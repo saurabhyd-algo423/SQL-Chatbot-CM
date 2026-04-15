@@ -1,0 +1,125 @@
+Rule ID: ORG001
+Category: Organizational Structure
+Paragraph: Our company is structured into various regions, including Southern, Great Lakes, and others. Offices are located in multiple cities across these regions. The company is divided into different divisions, including a Technology vertical. Office locations are typically referred to as "Division/City, State". This structure influences employee assignments and project distributions.
+
+Rule ID: EMP001
+Category: Employee Information
+Paragraph: Employees have unique identifiers and their names include first, last, and middle components. They hold multiple titles: a regular title, an HR title (custhrtitle), and a Baker title (bakertitle). Each employee is associated with a specific office location and region. We track their division, practice area, total years of experience, years with our firm, email, work phone, and supervisor. An employee's location, division, and experience level are crucial for our operations.
+
+Rule ID: SKILL001
+Category: Skills and Certifications
+Paragraph: Employee skills and certifications are recorded in detail. Computer skills are categorized as Intermediate, Advanced, or Expert. We track a wide range of certifications including ITIL, GIS, and Microsoft certifications. Professional registrations (e.g., Licensed Surveyor, Professional Geologist, Registered Architect, Licensed Architect) are particularly important. We also record specific instrument proficiencies (e.g., Nuclear Densometers, Crack Gauges). This information is used for project staffing and professional development.
+
+Rule ID: EDU001
+Category: Education and Experience
+Paragraph: We record employees' degrees (custdegree) and specialties (custspecialty), such as Civil Engineering. Foreign work experience is tracked by country, often grouped into broader geographic regions: Americas, Asia Pacific, Europe, and Middle East/Africa. Military experience is noted, emphasizing experience within the past 10 years. We also record experience with state transportation departments.
+
+Rule ID: PROJ001
+Category: Project Information
+Paragraph: Projects have unique identifiers and descriptive names. We track financial information including the firm's cost and total project cost (custconstfinal for construction cost). Key dates include start date, actual completion date, and estimated completion date. We record the project manager (a value of '-1' or empty indicates no active PM), location details (address, city, county, state), and cost comments. Projects are associated with specific regions and classified as federal or non-federal.
+
+Rule ID: PROJ002
+Category: Project Classifications
+Paragraph: Projects are classified by contract types, crucial for understanding our engagements. IDIQ (Indefinite Delivery/Indefinite Quantity) related types are:
+1. Contract Type D
+2. Contract Type E
+3. MSA/IDIQ with Contract Max
+4. MSA/IDIQ without Contract Max
+Other types include 'CM Fee'. We categorize by delivery methods, specific practices (e.g., Inspection Services), and billing types (e.g., Overhead). Projects are often associated with specific submarket owners (e.g., Water). When querying for IDIQ contracts, consider all four IDIQ-related contract types.
+
+Rule ID: CLIENT001
+Category: Client Information
+Paragraph: Clients range from government agencies to private companies, each with a unique identifier. We categorize them by sector (public or private) and maintain records of long-term agreements. Some clients, like SAIC or state departments of transportation (e.g., SCDOT, FDOT), have specific requirements. We keep detailed contact information including addresses and key personnel.
+
+Rule ID: PROJ003
+Category: Project-Employee Association
+Paragraph: We track which employees work on each project. Employees often work on multiple projects, and projects typically involve multiple employees. We also record hours charged by employees to each project. This information is used for project management, resource allocation, and financial reporting.
+
+Rule ID: AWARD001
+Category: Awards and Recognitions
+Paragraph: We record project awards, including the awarding institution and description. The American Society of Landscape Architects is one notable awarding body. These awards are considered in project records and used in marketing efforts.
+
+Rule ID: SEARCH001
+Category: Data Variations
+Paragraph: Data entries may have variations. City names might have multiple forms (e.g., 'Pittsburgh' and 'Pittsburgh Area'). Skills and certifications may have terminology differences. Dates are crucial, particularly for project timelines and employee history. Searching for project descriptions may have variations. When searching, consider using wildcards or LIKE operations to account for these variations.
+
+Rule ID: BUS001
+Category: Specific Business Practices
+Paragraph: IDIQ contracts are a specific type we use. Subcontractor status is indicated by code 'C' in project records. Full-time construction inspection services are a notable work type. Work with government agencies, both as prime contractor and subcontractor, involves specific management and reporting practices.
+
+Rule ID: FIN001
+Category: Financial Tracking
+Paragraph: We distinguish between firm's cost and total project cost. Different billing types affect how project finances are handled. We track profitability of customer segments and use metrics like Customer Lifetime Value (CLV) in analyzing client relationships. For construction costs, use the custconstfinal field.
+
+Rule ID: GEO001
+Category: Geographic Information
+Paragraph: We maintain detailed geographic information for projects and employee offices, including city, county, state, and country. This informs project management, work distribution analysis, and resource allocation.
+
+Rule ID: GEO002
+Category: State Representation
+Paragraph: We use standard two-letter state codes in our systems (e.g., NY for New York, FL for Florida). This applies to all state references in our data, including project locations and employee office locations.
+
+Rule ID: INTL001
+Category: International Experience Categorization
+Paragraph: In our company, we categorize international experience into four main regions:
+1. Americas: Includes North America, South America, Central America, and the Caribbean.
+2. Asia Pacific: Encompasses Central & South Asia, Northeastern Asia, Southeastern Asia, Australia and Oceania.
+3. Europe: Covers Northern Europe, Southern Europe, Eastern Europe, and Western Europe.
+4. Middle East/Africa: Includes the Middle East, Northern Africa, and Southern Africa.
+This categorization is used when discussing or analyzing our employees' foreign work experience.
+
+Rule ID: ABBR001
+Category: Abbreviations, Terminology, and Synonyms
+Paragraph: Our industry uses many abbreviations and specialized terms. Some common examples include:
+- SCDOT: South Carolina Department of Transportation (name of the client)
+- DOT: Department of Transportation
+- IDIQ: Indefinite Delivery/Indefinite Quantity
+- GIS: Geographic Information System
+- ITIL: Information Technology Infrastructure Library
+- PM: Project Manager
+- CLV: Customer Lifetime Value
+In our internal systems, we use 'C' to indicate when we are acting as a subcontractor on a project.
+Related terms in our field include:
+- Water treatment, which may also be referred to as wastewater management or water purification
+- Construction inspection, which might be called site inspection or building inspection
+Understanding these terms and their relationships is crucial for interpreting and discussing our projects and operations.
+
+Rule ID: PROJ004
+Category: Project Roles and Responsibilities
+Paragraph: We work in various capacities on projects, including as a subcontractor. Subcontractor status is noted with code 'C' in project records. This is important for analyzing our project portfolio and understanding our role in different projects.
+
+Rule ID: CONT002
+Category: Contract and Task Order Management
+Paragraph: We manage various contract types, including those with task orders. Each contract has a unique agreement number (e.g., 'S-EMW-2003-CO-0137'). Task orders may have project numbers starting with prefixes like '1', '2', 'b', 'r', or '6'. We track dates, costs, and assigned Project Manager (PM) for each task order and contract.
+
+Rule ID: PROJ005
+Category: Project Manager Information
+Paragraph: Each project is assigned a Project Manager (PM), identified by a unique employee identifier. A PM ID of '-1' or an empty value indicates no active PM is currently assigned. This distinction is important when querying for projects with active management.
+
+Rule ID: CERT001
+Category: LEED Certifications
+Paragraph: We track various LEED Accredited Professional (AP) certifications, which are crucial for our sustainability initiatives. LEED AP certifications come in different specialties:
+1. LEED AP
+2. LEED Accredited Professional 
+3. LEED Accredited Professional BD+C
+4. LEED Accredited Professional ID+C
+5. LEED Accredited Professional ND
+6. LEED Accredited Professional O+M
+7. LEED Accredited Professional ND ID+C
+We also have general LEED AP certifications without specific specialty designations. When querying for LEED AP professionals, consider all these variations and use LIKE operations with wildcards to account for different ways these might be recorded in our system.
+
+Rule ID: EMP002
+Category: Employee Roles and Specialties
+Paragraph: Employee roles and specialties are recorded in multiple fields. While 'custspecialty' might indicate a broad area like "Civil Engineering", the 'roledescription' field in vision.emprojectassoc table provides more specific roles like "Civil Engineer" or "Transportation Engineer". When searching for specific engineering roles, it's important to check both the specialty and role description fields to ensure comprehensive results.
+
+Rule ID: TRAIN001
+Category: Safety Training and Certifications
+Paragraph: We track various safety trainings and certifications. The OSHA 40-hour safety training is a crucial certification and is represented in our records as "OSHA 40 hour safety training" without the hyphen.
+
+Rule ID: SEARCH002
+Category: Search Strategies for Entity Names
+Paragraph: When searching for entities such as client names, institutions, professions, specialties, divisions or verticals, it's crucial to use LIKE operations to account for variability in how these might be recorded.
+
+Rule ID: EMP003
+Category: Specialized Roles
+Paragraph: Our company employs professionals in various specialized roles. One such role is that of Community Planners. When querying for specific roles, consider that these might be recorded in different ways (e.g., in role descriptions or specialties) and use appropriate search strategies to ensure all relevant employees are identified.
